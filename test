@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roti Bagoo</title>
+</head>
+<body>
+  <h1>Selamat datang di Website Roti Bagoo 🍞</h1>
+  <p>Ini website percobaan pertama pakai GitHub Pages.</p>
+  <a href="https://wa.me/6281234567890" target="_blank">Hubungi Kami via WhatsApp</a>
+</body>
+</html>
